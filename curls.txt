@@ -1,0 +1,13 @@
+curl --location 'http://localhost:3000/exemple/create' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "email": "teste@teste.com",
+    "password": "123456"
+}'
+
+
+curl --location 'http://localhost:3000/exemple/login?email=teste%40teste.com&password=123456'
+
+
+curl --location 'http://localhost:3000/exemple/param/nome-teste' \
+--header 'Access-Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXJhbWV0cm8iOiJ0ZXN0ZUB0ZXN0ZS5jb20iLCJpYXQiOjE3NjA3MzE1OTEsImV4cCI6MTc2MDgxNzk5MX0.kaOgykEzF7G9Fs2gCUWb2Q4rnBFjliGpwhgJuPMyRDk'
